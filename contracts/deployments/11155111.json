@@ -1,0 +1,6 @@
+{
+  "chainId": 11155111,
+  "network": "sepolia",
+  "LeaseRegistry": "0x0a5e760B0bD7A70bd257f0Ef8BeE76FC3679860D",
+  "RentTreasury": "0x3B2cbEd8ee7F98F0a157E5d5aFfDC9C3571812A3"
+}
